@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1780742744457,
+      "tag": "0000_wet_magneto",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1780743099282,
+      "tag": "0001_smooth_stepford_cuckoos",
+      "breakpoints": true
+    }
+  ]
+}
